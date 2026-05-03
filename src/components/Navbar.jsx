@@ -8,7 +8,7 @@ function Navbar() {
           <Link to="/" className="navbar-logo-dark w-nav-brand w--current" aria-current="page">
             <div className="main_team_logo">TEAM ZYPHERS</div>
           </Link>
-          <Link to="http://localhost:5174/" className="consultancy-btn">
+          <Link to="https://vitalis-ai-get-consultancy.netlify.app/" className="consultancy-btn">
             <span className="consultancy-btn-text">Get Consultancy</span>
             <span className="consultancy-btn-arrow">→</span>
           </Link>

@@ -17,7 +17,7 @@ function CtaSection() {
             <div className="big-text cta">Start Consultation NOW</div>
           </div>
           <div className="cta-button-wrap">
-            <Link to="http://localhost:5174/" className="button-slide w-inline-block">
+            <Link to="hhttps://vitalis-ai-get-consultancy.netlify.app/" className="button-slide w-inline-block">
               <div className="button-slide-in-wrap">
                 <div style={buttonBgTransform} className="button-bg-wrap">
                   <div aria-hidden="true" style={buttonSkewTransform} className="button-bg"></div>

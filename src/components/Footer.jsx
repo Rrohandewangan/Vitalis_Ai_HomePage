@@ -49,7 +49,7 @@ function Footer() {
                 <div className="footer-text" style={{ color: '#fff', fontWeight: 600, marginBottom: '0.5vw', fontSize: '1.3vw' }}>Contact</div>
                 <div className="footer-page no-hover"><div className="footer-text">teamzyphers@gmail.com</div></div>
                 <div className="footer-page no-hover"><div className="footer-text">India</div></div>
-                <Link to="http://localhost:5174/" className="footer-page w-inline-block" style={{ marginTop: '0.5vw' }}>
+                <Link to="https://vitalis-ai-get-consultancy.netlify.app/" className="footer-page w-inline-block" style={{ marginTop: '0.5vw' }}>
                   <div className="footer-text" style={{ color: '#2EC4B6', fontWeight: 500 }}>Get Consultancy →</div>
                 </Link>
               </div>
